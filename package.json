@@ -1,0 +1,37 @@
+{
+	"name": "shopswift",
+	"version": "1.0.0",
+	"description": "eCommerce application built with MERN stack",
+	"type": "module",
+	"main": "server.js",
+	"scripts": {
+		"start": "node backend/server.js",
+		"server": "nodemon backend/server.js",
+		"client": "npm run dev --prefix frontend",
+		"both": "concurrently \"npm run server\" \"npm run client\"",
+		"data:import": "node backend/seeder",
+		"data:destroy": "node backend/seeder -d"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/4kent4/shopswift-ecomm-mern-stack.git"
+	},
+	"author": "Kent Fortich",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/4kent4/shopswift-ecomm-mern-stack/issues"
+	},
+	"homepage": "https://github.com/4kent4/shopswift-ecomm-mern-stack#readme",
+	"dependencies": {
+		"bcryptjs": "^2.4.3",
+		"cookie-parser": "^1.4.6",
+		"dotenv": "^16.3.1",
+		"express": "^4.18.2",
+		"jsonwebtoken": "^9.0.1",
+		"mongoose": "^7.4.2",
+		"multer": "^1.4.5-lts.1"
+	},
+	"devDependencies": {
+		"concurrently": "^8.2.0"
+	}
+}
